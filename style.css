@@ -1,0 +1,382 @@
+
+
+body {
+    background-color: #0b0b16;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+h1 {
+    color: #a970ff;
+    font-size: 35px;
+}
+
+p {
+    color: #b8b8c9;
+    font-size: 17px;
+}
+
+h2 {
+    color: #ffffff;
+}
+
+.dashboard {
+    padding: 20px;
+}
+
+.card {
+    background-color: #191929;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 15px;
+    border: 1px solid #6336a8;
+}
+
+.card h2 {
+    color: #b68aff;
+}
+
+.card p {
+    color: #dddddd;
+}
+.container {
+    display: flex;
+    min-height: 90vh;
+    gap: 20px;
+}
+
+.sidebar {
+    width: 220px;
+    background-color: #191929;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.sidebar h2 {
+    color: #a970ff;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+.sidebar a:hover {
+    background-color: #6336a8;
+}
+
+.main {
+    flex: 1;
+    padding: 20px;
+}
+#taskList {
+    padding: 0;
+    list-style: none;
+}
+
+#taskList li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    justify-content: space-between;
+    margin-top: 12px;
+    padding: 12px;
+    background: #25253a;
+    border-radius: 8px;
+}
+
+#taskList li span {
+    flex: 1;
+}
+
+#taskList input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #a970ff;
+}
+
+#taskList button {
+    background: #dc3545;
+}
+<div class="card" id="timetable">
+
+    <h2>My College Timetable</h2>
+
+    <table>
+        <tr>
+            <th>Day</th>
+            <th>Subject</th>
+            <th>Time</th>
+        </tr>
+
+        <tr>
+            <td>Monday</td>
+            <td>Mathematics</td>
+            <td>9:00 AM</td>
+        </tr>
+
+        <tr>
+            <td>Tuesday</td>
+            <td>C Programming</td>
+            <td>10:00 AM</td>
+        </tr>
+
+        <tr>
+            <td>Wednesday</td>
+            <td>Physics</td>
+            <td>11:00 AM</td>
+        </tr>
+
+        <tr>
+            <td>Thursday</td>
+            <td>Engineering Mechanics</td>
+            <td>9:00 AM</td>
+        </tr>
+
+        <tr>
+            <td>Friday</td>
+            <td>Basic Electrical</td>
+            <td>10:00 AM</td>
+        </tr>
+
+    </table>
+
+</div>
+.profile-avatar {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #7c3aed, #a78bfa);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    font-weight: bold;
+    margin: 15px auto;
+}
+
+#profile {
+    text-align: center;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.skills span {
+    background: #39306b;
+    color: white;
+    padding: 9px 16px;
+    border-radius: 20px;
+}
+/* Responsive Dashboard Layout */
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.sidebar {
+    flex: 0 0 220px;
+}
+
+.card {
+    flex: 1 1 260px;
+    min-width: 260px;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+/* Mobile Layout */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        flex: none;
+    }
+
+    .card {
+        width: 100%;
+        min-width: 0;
+    }
+}
+.attendance-summary {
+    background: #211638;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 15px 0;
+}
+
+#attendancePercentage {
+    color: #a879ff;
+    font-size: 35px;
+    margin: 10px 0;
+}
+
+.attendance-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 15px 0;
+}
+
+.attendance-buttons button,
+#attendance button {
+    background: #713bd1;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#attendance button:hover {
+    background: #925cff;
+}
+#cgpa input {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 15px;
+    border-radius: 8px;
+    border: 1px solid #6c3bd1;
+    background: #211638;
+    color: white;
+}
+
+#cgpa label {
+    color: #ddd;
+}
+
+#cgpa button {
+    background: #713bd1;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#cgpaResult {
+    color: #b58aff;
+    margin-top: 20px;
+}
+#pomodoro {
+    text-align: center;
+}
+
+#timerDisplay {
+    font-size: 55px;
+    color: #a879ff;
+    margin: 20px;
+}
+
+.timer-buttons,
+.timer-modes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+#pomodoro button {
+    background: #713bd1;
+    color: white;
+    border: none;
+    padding: 11px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.analytics-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.analytics-box {
+    background: #211638;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.analytics-box h3 {
+    color: #b58aff;
+    font-size: 28px;
+}
+
+.analytics-box p {
+    color: #ccc;
+}
+
+#analytics h2,
+#analytics h3 {
+    margin-bottom: 15px;
+}
+
+@media (max-width: 500px) {
+    .analytics-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.weekly-chart {
+    background: #211638;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.chart-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.chart-day {
+    width: 40px;
+    color: white;
+}
+
+.chart-bar {
+    height: 12px;
+    background: #713bd1;
+    border-radius: 10px;
+}
+
+.chart-count {
+    color: #ccc;
+}
+.motivation-card {
+    background: linear-gradient(135deg, #211638, #45217a);
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.motivation-card p {
+    color: white;
+    font-size: 18px;
+    font-style: italic;
+}
